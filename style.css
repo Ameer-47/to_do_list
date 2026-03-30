@@ -1,0 +1,49 @@
+body {
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  text-align: center;
+  margin:auto;
+  background:linear-gradient(117deg,rgb(121, 121, 157),rgb(239, 223, 223),rgb(227, 215, 215),rgb(224, 242, 224),rgb(249, 249, 208),rgb(250, 232, 200),rgb(240, 229, 229));
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-size: 20px;
+  
+}
+
+h3 {
+  color:rgb(139, 38, 159);
+  font-size: 35px;
+  font-style:oblique;
+}
+
+input {
+  padding: 8px;
+  width: 250px;
+  border-radius: 10px;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 400;
+  font-size: 18px;
+  border: 1px solid black;
+}
+
+button {
+  padding: 8px 12px;
+  margin-left: 5px;
+  cursor: pointer;
+  border-radius: 10px;
+  font-weight: 800;
+  border: 1px solid black;
+}
+
+ul {
+  margin-top: 50px;
+  list-style-position: inside;
+  padding-left: 0;
+  list-style-type:circle;
+}
+
+li {
+  margin: 5px;
+  margin-top: 20px;
+  cursor: pointer;
+}
